@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom CSS for tooltips and code copy button */
+.grok-sup-tooltip {
+  position: relative;
+}
+
+.grok-sup-tooltip:hover::after {
+  content: "Click to view source";
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(31, 41, 55, 0.9);
+  color: #fff;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  white-space: nowrap;
+  z-index: 50;
+}
+
+.code-copy-btn {
+  transition: background-color 0.12s ease;
+}
